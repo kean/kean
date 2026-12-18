@@ -1,4 +1,5 @@
-Hi, I'm Alex (short for Alexander). I'm an iOS engineer at [Automattic](https://automattic.com), working on [Pocket Casts](https://pocketcasts.com). I focus on performance, networking, and developer tools.
+Hi, I'm Alex (short for Alexander) 😸 
+I'm an iOS engineer at [Automattic](https://automattic.com), working on [Pocket Casts](https://pocketcasts.com). I focus on performance, networking, and developer tools.
 
 I built [Nuke](https://github.com/kean/Nuke), an image loading system and [Pulse](https://github.com/kean/Pulse), a network logger that works like Safari Web Inspector for native apps.
 
